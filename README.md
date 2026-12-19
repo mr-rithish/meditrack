@@ -50,7 +50,7 @@ Every individual medicine gets a unique serial in GS1 format (`2026-PFZ-ASP-0000
 ### 🚛 Supply Chain Tracking
 Every middleman (wholesaler, distributor) scans the box QR at their checkpoint. Each scan creates a timestamped transaction record with actor ID and GPS coordinates. The medicine's `current_location` is updated in real time.
 
-### 🛡️ 8-Layer Verification Engine
+### 🛡️ 4-Layer Verification Engine
 When anyone scans a medicine, it passes through 8 sequential security checks:
 
 | Layer | What It Checks | What It Catches |
